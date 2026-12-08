@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1148,
+  "structure": "umbrella",
+  "slug": "unfairdismissallawyersaustralia-com-111",
+  "project": "unfair-dismissal-lawyers-local-options-compared-1292c3af7203db8",
+  "parent_t1_ref": "unfairdismissallawyersaustralia-com-155",
+  "node_role": "feeder",
+  "money_target": "unfairdismissallawyersaustralia.com.au",
+  "primary_kw": "unfair dismissal lawyers local options compared",
+  "intended_url": "https://aumedia.neocities.org/unfair-dismissal-lawyers-local-options-compared-1292c3af7203db8/",
+  "tier": "T2",
+  "writeback_nonce": "4013d3aecf7434e3",
+  "links": [
+    {
+      "target_url": "http://unfair-dismissal-lawyers-beginner-guide-dbc5ccc892225e7c75dfda5.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "Unfair Dismissal Lawyers Beginner Guide: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
